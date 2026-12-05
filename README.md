@@ -10,6 +10,12 @@ a stereo scope.
 trinocular port. The touchscreen (right) shows the live view, and the same feed
 is streaming over Wi-Fi into OBS on the PC (left).*
 
+![Close-up of the Pi collar on the camera adapter](images/rig_collar_closeup.jpg)
+
+*Close-up of the printed collar: it clamps the 0.5X C-mount adapter with two M3
+screws and holds the Pi 5 right beside the HQ camera, so a short ribbon cable is
+all you need.*
+
 - Full-screen live view on a 7" touchscreen
 - **REC** – 1080p30 H.264 video to the SD card
 - **STREAM** – live feed to OBS over Wi-Fi (via MediaMTX / WebRTC)
