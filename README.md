@@ -4,6 +4,12 @@ A Raspberry Pi 5 + HQ Camera turned into a touchscreen camera for a trinocular
 stereo microscope. Built for watch work, but it works for anything you put under
 a stereo scope.
 
+![The finished rig, streaming to OBS](images/rig_streaming.jpg)
+
+*The Pi 5 and HQ camera ride on a printed collar on the 0.5X adapter in the
+trinocular port. The touchscreen (right) shows the live view, and the same feed
+is streaming over Wi-Fi into OBS on the PC (left).*
+
 - Full-screen live view on a 7" touchscreen
 - **REC** – 1080p30 H.264 video to the SD card
 - **STREAM** – live feed to OBS over Wi-Fi (via MediaMTX / WebRTC)
