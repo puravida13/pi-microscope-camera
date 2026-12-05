@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Microscope Cam
+Comment=Live view, record, stream, time-lapse
+Exec=sh -c 'python3 "$HOME/microscope_cam.py"'
+Icon=camera-video
+Terminal=false
+Categories=Graphics;Video;
